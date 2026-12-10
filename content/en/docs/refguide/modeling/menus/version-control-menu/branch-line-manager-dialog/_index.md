@@ -19,6 +19,10 @@ A branch line allows independent development from other development lines. There
 
 To switch to a branch line you have created, either double-click the branch you want to open or select the branch and click **Switch branch**.
 
+You can also switch to a branch line that is already on your computer from the status bar. Click the branch name in the status bar to open a list of all known working copies of the app on your computer. Choose a working copy to open it. The working copy that is currently open has a check mark and cannot be selected.
+
+If a branch line has more than one working copy on your computer, each entry shows the branch name followed by the name of the working copy's folder in parentheses, for example, **feature-login (MyApp-2)**. Branch lines that are not on your computer are not in the list. To see all branch lines, click **Show all branches** at the bottom of the list. This opens the **Branches** pane.
+
 ## Location
 
 {{% alert color="warning" %}}
