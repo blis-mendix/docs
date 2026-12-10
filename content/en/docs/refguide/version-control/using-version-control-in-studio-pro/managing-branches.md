@@ -26,6 +26,8 @@ You can create branch lines from the **Branch Line Manager** which you can find 
 
 {{< figure src="/attachments/refguide/version-control/using-version-control-in-studio-pro/create-branch-line.png" class="no-border" >}}
 
+To switch to a branch line that is already on your computer, click the branch name in the status bar and choose it from the list. For more information, see [Branch Line Manager](/refguide/branch-line-manager-dialog/).
+
 The most common examples on using branch lines are [patching a deployed application](#patch) and [developing a new feature](#new-feature).
 
 ### Patching a Deployed Application {#patch}
